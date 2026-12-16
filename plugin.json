@@ -19,7 +19,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Prosta",
-        "shortDescription": "Discover and manage appointments",
+        "shortDescription": "Find and manage appointments",
         "longDescription": "Discover businesses, services, professionals and availability. Use your existing Prosta account for current and past appointments. When the connected server exposes action tools, fresh read/write consent permits preparation of bookings, edits or cancellation. You personally review and approve each exact proposal on Prosta; the model cannot approve. Preparation and availability do not reserve a slot. Check the action receipt and fetch the current appointment before reporting status; pending is not confirmed. Payments, deposits, packages and photos continue in Prosta.",
         "developerName": "Prosta",
         "category": "Productivity",
